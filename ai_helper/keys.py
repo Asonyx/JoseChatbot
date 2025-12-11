@@ -1,0 +1,2 @@
+MISTRAL_KEY = "votre-cle-api" # Il est possible d'en créer une ici https://admin.mistral.ai/organization/api-keys
+GOOGLE_API = "votre-cle-api" # Il est possible d'en créer une ici https://aistudio.google.com/api-keys?hl=fr

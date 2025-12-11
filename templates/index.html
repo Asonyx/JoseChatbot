@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>José - Poser une question</title>
+    <link rel="stylesheet" href="../static/jose-style.css"/>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify/dist/purify.min.js"></script>
+</head>
+<body>
+
+    <header class="page-header">
+        <a href="/"><h1 class="logo">⚉  JOSÉ</h1></a>
+
+        <!--<button class="theme-switch">☀️</button>-->
+    </header>
+
+    <main>
+
+        <section class="welcome-section">
+            <div class="hero-text">
+                <div class="description">
+                    <h1>Bonjour, je suis José.</h1>
+                    <p class="subtitle">Osez José, questionnez José.</p>
+                </div>
+                <img class="hero-image" src="../static/jos-2.png" alt="Portrait de José"/>
+                <div class="decorative-face">( ͡° ͜&nbsp;&nbsp;͡°)</div>
+            </div>
+
+        </section>
+
+        <section id="chat-container" class="chat-container" style="display: none;">
+        </section>
+
+        <footer class="search-form">
+            <input type="search" id="question-bar" placeholder="Demander moi quelques chose ...." aria-label="Rechercher">
+        </footer>
+
+    </main>
+
+    <script defer src="../static/script.js"></script>
+</body>
+</html>
